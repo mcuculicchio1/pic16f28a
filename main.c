@@ -64,7 +64,7 @@ void Actualizar() {
     PORTB = tabla_mhz[indice];
 }
 
-void main() {
+int main() {
     Lcd_Init();
     ultimo_A = RA0;
     Actualizar();
@@ -81,4 +81,5 @@ void main() {
         }
         ultimo_A = RA0;
     }
+    return 0;
 }

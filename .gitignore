@@ -9,4 +9,3 @@ _build/
 !cmake/**/user.cmake
 cmake/**/.generated/*
 cmake/**/CMake*
-out/
